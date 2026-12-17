@@ -3,6 +3,7 @@ name: Epic
 about: A large body of work that can be broken down into stories, enablers, and tasks.
 title: "Epic: [Short Name]"
 type: "Epic"
+labels: "meta"
 ---
 
 # Epic: [Title]
