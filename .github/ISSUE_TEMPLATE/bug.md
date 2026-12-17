@@ -3,6 +3,7 @@ name: Bug
 about: A bug in the software.
 title: [Short Name]
 type: Bug
+label: bug
 ---
 
 ### Issue description
