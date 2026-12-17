@@ -3,6 +3,7 @@ name: Change Request
 about: A change request to existing functionality 
 title: [Short Name]
 type: "Change Request"
+labels: "change request"
 ---
 
 ### Issue description
