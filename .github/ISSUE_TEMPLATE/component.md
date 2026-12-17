@@ -3,6 +3,7 @@ name: Component
 about: This template defines a template for atomic component issues for the Design System.
 title: "[Short Name]"
 type: "Story"
+labels: "story"
 ---
 
 ### Build xxx component based on design specs/requirements documented in this ticket
