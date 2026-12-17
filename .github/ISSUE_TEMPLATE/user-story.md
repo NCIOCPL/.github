@@ -3,6 +3,7 @@ name: User Story
 about: This template provides a basic structure for user story issues.
 title: "Story: [Short Name]"
 type: "Story"
+labels: "story"
 ---
 
 ## As a [role], I want [feature], so that [benefit]
